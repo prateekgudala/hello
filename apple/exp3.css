@@ -1,0 +1,30 @@
+h1{
+    text-align: center;
+    color: rgb(14, 15, 14);
+}
+body{
+    background-color: rgb(22, 253, 253);
+    border: 6px solid rgb(10, 10, 10) ;
+
+   margin-left:600px;
+   margin-right:600px;
+    background-image: url("../kl jobportal/images/backgound.jpg");
+}
+.cont{
+    
+    text-align: center;
+    
+    position: grid;
+}
+label{
+    text-align: center;
+    padding:10px;
+    display: block;
+}
+div{
+    margin-top: auto;
+}
+.container label{
+    margin-bottom: 6px;
+    font-weight: 17px;
+}
